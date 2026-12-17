@@ -1,0 +1,6 @@
+{
+  "name": "Gamelan Nusantara",
+  "description": "An interactive cultural and musical learning platform exploring traditional Indonesian gamelan history, instruments, scales, rhythms, and a playable virtual gamelan simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
